@@ -1,0 +1,9 @@
+# Compilados de Maven / IntelliJ
+target/
+out/
+
+# Configuración local de IntelliJ
+.idea/workspace.xml
+.idea/dataSources.local.xml
+**/.idea/workspace.xml
+**/.idea/dataSources.local.xml
