@@ -12,8 +12,9 @@
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <!-- Clase que arranca NetBeans al pulsar Run -->
-        <exec.mainClass>vista.vPrincipal</exec.mainClass>
+        <!-- Clase que arranca NetBeans al pulsar Run.
+             Para volver a la interfaz grafica: vista.vPrincipal -->
+        <exec.mainClass>pruebas.Main</exec.mainClass>
     </properties>
 
     <!-- Apartado 2.3 (y 6.1 para SwingX) -->
@@ -37,4 +38,21 @@
             <version>1.6.1</version>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <!-- Vistas desactivadas de momento: no se compilan.
+                         Para reactivarlas, borra este bloque <excludes>. -->
+                    <excludes>
+                        <exclude>vista/**</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>
