@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="WorkspaceSettings">
-    <project name="ejercicios-jdbc" path="$PROJECT_DIR$/ACDT-JDBC" />
-    <project name="ConexionJDBC" path="$PROJECT_DIR$/ConexionJDBC" />
-    <project name="Cierre_Comisiones" path="$PROJECT_DIR$/Cierre_Comisiones" />
-    <project name="Practica_Integradora" path="$PROJECT_DIR$/Practica_Integradora" />
-    <project name="Practica_Integradora" path="$PROJECT_DIR$/Practica-Gestion-de-Flotas-Vicente-Espadas-main" />
+    <project name="pom.xml" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-JDBC/ACDT-JDBC" />
+    <project name="pom.xml" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-JDBC/ConexionJDBC" />
+    <project name="pom.xml" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-JDBC/Cierre_Comisiones" />
+    <project name="pom.xml" path="$PROJECT_DIR$/1-Evaluacion/Tema-1-Ficheros/Practica_Integradora" />
+    <project name="Ejercicio1Hibernate" path="$PROJECT_DIR$/1-Evaluacion/Tema-3-Hibernate/Ejercicio1Hibernate" />
     <option name="workspace" value="true" />
   </component>
 </project>
